@@ -1,2 +1,2 @@
-FROM docker.elastic.co/beats/filebeat:9.3.2
-COPY --chown=root:filebeat filebeat.yml /usr/share/filebeat/filebeat.yml
+FROM docker.elastic.co/beats/filebeat-wolfi:9.5.7
+COPY --chown=root:filebeat --chmod=0644 filebeat.yml /usr/share/filebeat/filebeat.yml

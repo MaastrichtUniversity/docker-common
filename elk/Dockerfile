@@ -1,8 +1,8 @@
-FROM sebp/elk:9.3.1
+FROM sebp/elk:9.5.7
 
 ENV LOGSTASH_HOME /opt/logstash
 
-ARG VER_ELK=9.3.1
+ARG VER_ELK=9.5.7
 #note: elk version must correspond to the version of the docker-image of sebp/elk!
 ARG VER_ELASTICDUMP=6.124.2
 
